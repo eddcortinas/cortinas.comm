@@ -1,0 +1,3 @@
+User-agent: *
+# Prévia: fora do Google até a Cortinas.com ter domínio próprio
+Disallow: /
